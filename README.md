@@ -11,3 +11,7 @@ R code for the figures.  A copy of just the R code has been extracted into
 The `./Diagrams/` and `./Pinker/` directories contain
 additional code for generating diagrams.
 
+The latest version of these materials are also available from
+[Figshare](10.17608/k6.auckland.35257975).
+
+This work is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
