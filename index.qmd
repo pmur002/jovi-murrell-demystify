@@ -62,7 +62,7 @@ for quantitative colour encodings.
 
 The source files required to reproduce this document, including data files
 and R code for figures, are available from
-[Figshare](10.17608/k6.auckland.35257975).
+[Figshare](https://doi.org/10.17608/k6.auckland.35257975).
 
 ###### Authorship
 
